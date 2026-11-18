@@ -12,6 +12,10 @@
 
 Baranger J., Demene C., Frerot A., Faure F., Delanoë C., Serroune H., Houdouin A., Mairesse J., Biran V., Baud O., Tanter M. "Bedside functional monitoring of the dynamic brain connectivity in human neonates." *Nature Communications* 2021; 12: 1080. [doi:10.1038/s41467-021-21387-x](https://doi.org/10.1038/s41467-021-21387-x) · [Europe PMC](https://europepmc.org/article/PMC/PMC7889933).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The paper studies resting-state functional connectivity in neonates with functional ultrasound (fUS). The Source Data file (`41467_2021_21387_MOESM10_ESM.xlsx`, kept in `sources/`) has four sheets. The sheet "Figure 4 - Preterm Neonates" has the caption "Cosine of the instantaneous phase-shift between the different cerebral areas labelled in top row. N = 6 preterm neonates. The vertical axis correspond to time, with a step of 1 second between each line". It holds one block of 15 columns (one per pair of the areas FLR, CGR, TR, TL, CGL, FLL) for each of six neonates; each row is one second. `Nature-Communications-2021-PMC7889933-10.1038--s41467-021-21387-x-neonatal-fus-connectivity.csv` transcribes all six blocks (1791 rows); the paper's column names are kept.
@@ -162,7 +166,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "This research received funding from the Premup Foundation, the Chiesi Foundation Onlus and the European Union’s Seventh Framework Program (FP7/2007-2013)/ERC Advanced Grant Agreement 339244-FUSIMAGINE."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
