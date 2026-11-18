@@ -38,7 +38,7 @@ The same in NumPy: `np.random.seed(5489); u = np.random.random_sample(391)[100:]
 - The values are uniform on [0.9, 1) (counts per tenth of the interval: 31, 26, 21, 29, 29, 35, 27, 28, 39, 26; minimum 0.900092, maximum 0.999537).
 - The match is exact: each of the 291 published numbers is identical to the generated one, bit for bit (largest difference 0). The cells hold 16-digit values, not rounded ones.
 - The block starts at draw 100 of the stream; the first 100 draws are not found in this sheet.
-- The other 14 columns of this neonate are not reproduced by this stream or by any other generator in the screen's index (see "Not explained"). The original screen of the whole workbook (2,991 sequences) reported only this column; its run record is in `screen/original_run_meta.json`.
+- The other 14 columns of this neonate are not reproduced by this stream or by any other generator in the screen's index (see "Not explained"). The original screen of the whole workbook (2,991 sequences) reported only this column.
 - The paper does not say that these values were generated.
 
 `python replay.py` regenerates the cells with NumPy only, writes `compare.csv` and exits non-zero on any mismatch. It prints:
@@ -78,7 +78,7 @@ All values are printed in full; `diff` is published − generated.
 
 - Why the first 100 draws of the stream are not found in the sheet.
 - Why the sheet has TR and TL columns for #6 when those areas are blank in Figure 2 c-d, and why TR and TL columns of #6 coincide in every pair except TR-TL. I do not know whether these columns were derived, copied or filled in another way, and the other columns that involve TR or TL were not reproduced.
-- The other 14 columns of #6 are not reproduced by any indexed generator and seed: `rngdetect screen --deep` on this block (CPU, `screen/neonate6_block.csv`; output in `screen/out/`) tested 306 sequences and returned one hit, TR-TL. The original screen of the whole workbook reported only the same column (`screen/original_run_meta.json`). Neonates #1-#5 and the other sheets were not screened again here.
+- The other 14 columns of #6 are not reproduced by any indexed generator and seed: `rngdetect screen --deep` on this block (CPU, `screen/neonate6_block.csv`; output in `screen/out/`) tested 306 sequences and returned one hit, TR-TL. The original screen of the whole workbook reported only the same column (the screen's run record). Neonates #1-#5 and the other sheets were not screened again here.
 - The occurrence rates reported in the paper for the four connectivity states (e.g. "43 ± 9%" and "68 ± 10%") come from k-means clustering with random initialisation (500 trials) on the full stack of these phase matrices. They cannot be recomputed exactly from the sheet here, so it is not known how, or whether, the #6 TR-TL column enters them. The text of Figure 4 uses six areas (including the thalamus) for six preterm neonates; the Methods describe a four-parcel analysis with "five acquisitions on preterm". How the sheet's blocks map to those analyses was not checked.
 - The sheet "Figure 2 c-d" has two blocks titled "Preterm neonate #1" (rows 4 and 20) and no "#2" before the one at row 36; this does not affect the reproduced column.
 
